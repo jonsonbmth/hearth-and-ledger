@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hearth &amp; Ledger — Household Budget Planner</title>
+<meta name="description" content="Hearth &amp; Ledger is a household budget planner for the Marlowe family: track income, spending by category, savings goals and month-by-month progress.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 3 3 14h3v13h8v-8h4v8h8V14h3L16 3z' fill='%2314532d'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#/">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" width="34" height="34"><path d="M16 3 3 14h3v13h8v-8h4v8h8V14h3L16 3z" fill="#f5efe3"/><path d="M13 27v-8h6v8" fill="#1f6f4a"/></svg>
+      </span>
+      <span class="brand-text">
+        <span class="brand-name">Hearth &amp; Ledger</span>
+        <span class="brand-tag">The Marlowe household budget</span>
+      </span>
+    </a>
+    <nav class="main-nav" aria-label="Sections">
+      <a href="#/" data-nav="overview">Overview</a>
+      <a href="#/income" data-nav="income">Income</a>
+      <a href="#/expenses" data-nav="expenses">Expenses</a>
+      <a href="#/goals" data-nav="goals">Savings goals</a>
+      <a href="#/compare" data-nav="compare">Compare months</a>
+      <a href="#/plan" data-nav="plan">Budget plan</a>
+    </nav>
+    <div class="month-switch" aria-label="Month">
+      <button id="month-prev" type="button" aria-label="Previous month">&#8249;</button>
+      <span id="month-label">November 2026</span>
+      <button id="month-next" type="button" aria-label="Next month">&#8250;</button>
+    </div>
+  </div>
+</header>
+<main id="app" class="wrap"></main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p><strong>Hearth &amp; Ledger</strong> — a demo budget for the fictional Marlowe household (Daniel &amp; Priya, Maya, 9, and Leo, 6). All figures are illustrative, kept on this device only; nothing is sent anywhere.</p>
+    <p class="footer-note">Built as a single static site: no accounts, no tracking, no network requests.</p>
+  </div>
+</footer>
+</body>
+</html>
